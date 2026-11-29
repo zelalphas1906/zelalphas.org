@@ -108,9 +108,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream);outline-offs
 .item .who{font-size:13px;color:var(--cream);text-align:right}
 .programs .intro{margin-bottom:36px}
 /* events */
-.ev{display:grid;grid-template-columns:170px minmax(0,1fr) auto;gap:16px 36px;align-items:center;padding:28px 0;border-top:1px solid var(--black)}
+.ev{display:grid;grid-template-columns:260px minmax(0,1fr) auto;gap:16px 36px;align-items:center;padding:28px 0;border-top:1px solid var(--black)}
 .ev:last-of-type{border-bottom:1px solid var(--black)}
-.date{font:clamp(28px,3vw,38px)/1 "Libre Caslon Display",Georgia,serif;white-space:nowrap}
+.date{font:clamp(28px,3vw,38px)/1.1 "Libre Caslon Display",Georgia,serif;overflow-wrap:break-word}
 .date small{display:block;font:500 13px Montserrat,sans-serif;margin-top:8px}
 .ev h3{font:24px/1.2 "Libre Caslon Text",Georgia,serif;margin-bottom:6px}
 .ev p{margin:0;font-size:15px}
