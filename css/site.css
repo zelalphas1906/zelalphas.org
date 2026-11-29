@@ -131,7 +131,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream);outline-offs
 .gal figure.wide img{height:543px}
 .gal figcaption,.fly figcaption{font-size:13px;margin-top:10px;line-height:1.45}
 .fly-h{font:clamp(24px,2.6vw,30px)/1.2 "Libre Caslon Display",Georgia,serif;margin:64px 0 22px}
-.fly{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.fly{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
 .fly figure{margin:0}
 .fly a{display:block;text-decoration:none}
 .fly img{width:100%;aspect-ratio:9/12;object-fit:cover;object-position:top;box-shadow:0 1px 0 var(--black)}
