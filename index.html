@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeta Epsilon Lambda Chapter</title>
+<meta name="description" content="Alpha Phi Alpha Fraternity, Inc., Zeta Epsilon Lambda Chapter. Serving Monmouth and Ocean Counties, New Jersey, since 1955.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE distinguished and quiet: a 71-year-old institution of professional men
+   IDEA the printed program of a formal chapter banquet: set type, fine gold rules, black-and-white portraits
+   PICTURE real chapter photography in black and white: brothers across generations, the 1957 charter members
+   COLOUR brand only: black #000 ground, Old Gold #B8860B rules and names, cream #FAF0BE pages, white text
+   TYPE Libre Caslon (Adobe Caslon stand-in) for names and headings + Montserrat (Gotham stand-in) for text
+   LAYOUT name set across the top, photograph full width beneath; below, ruled sections like a printed program */
+:root{color-scheme:dark;--black:#000;--gold:#B8860B;--cream:#FAF0BE;--white:#FFF;--rule:color-mix(in srgb,#B8860B 55%,#000)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--black);color:var(--white);font:16px/1.65 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px)}
+h1,h2,h3{margin:0;font-weight:400;line-height:1.1;text-wrap:balance}
+h2{font:clamp(32px,4vw,46px)/1.1 "Libre Caslon Display",Georgia,serif;margin-bottom:28px}
+p{margin:0 0 1.1em;max-width:66ch}
+.lede{font:clamp(20px,2vw,23px)/1.5 "Libre Caslon Text",Georgia,serif}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 28px;font:600 14px/1 Montserrat,Arial,sans-serif;letter-spacing:.02em;text-decoration:none;border:1px solid var(--gold);transition:background .25s,color .25s,border-color .25s}
+.btn.solid{background:var(--gold);color:var(--black)}
+.btn.solid:hover{background:transparent;color:var(--gold)}
+.btn.line{color:var(--gold)}
+.btn.line:hover{background:var(--gold);color:var(--black)}
+.btn.ink{background:var(--black);color:var(--cream);border-color:var(--black)}
+.btn.ink:hover{background:transparent;color:var(--black)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:14px}
+.more{color:var(--gold);font-weight:600;font-size:14px;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px}
+/* emblems */
+.mark{display:flex;align-items:center;gap:14px}
+.mark .emb{display:flex;align-items:center;gap:10px;flex:none}
+.emb img{height:48px;width:auto}
+.emb i{width:1px;align-self:stretch;background:var(--rule)}
+.lockup{display:flex;align-items:center;gap:clamp(18px,3vw,32px);margin-bottom:28px}
+.lockup .c{height:clamp(120px,13vw,168px);width:auto}
+.lockup .s{height:clamp(104px,11vw,144px);width:auto}
+.lockup i{width:1px;align-self:stretch;background:var(--rule)}
+/* fraternity history */
+.fh-top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center;margin-bottom:clamp(48px,6vw,80px)}
+.crest-lg{width:clamp(170px,22vw,290px);height:auto}
+.kicker{font:500 15px/1.3 Montserrat,sans-serif;margin:0 0 14px}
+.fh .aims{border-color:var(--rule);color:var(--cream)}
+.jh{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.jh h3{font:clamp(28px,3.2vw,38px)/1.1 "Libre Caslon Display",Georgia,serif;color:var(--gold)}
+.jh p{margin:0;font-size:15px;color:var(--cream);max-width:52ch}
+.jewels{list-style:none;margin:0;padding:0;border-top:1px solid var(--gold)}
+.jewels li{display:grid;grid-template-columns:64px minmax(0,.95fr) minmax(0,1.5fr);gap:8px 40px;padding:26px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.jewels .n{font:24px/1 "Libre Caslon Display",Georgia,serif;color:var(--gold)}
+.jewels h4{margin:0;font:400 clamp(22px,2.2vw,26px)/1.2 "Libre Caslon Text",Georgia,serif}
+.jewels .yr{display:block;font:500 13px/1.3 Montserrat,sans-serif;color:var(--gold);margin-top:6px}
+.jewels p{margin:0;font-size:15px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:var(--black);border-bottom:1px solid var(--rule)}
+.nav .in{display:flex;align-items:center;gap:24px;padding:14px max(5vw,16px);max-width:1280px;margin:0 auto}
+.mark{text-decoration:none;flex:none;line-height:1.25}
+.mark .txt{display:block;font:inherit;color:inherit}
+.mark small{display:block;font:500 11px/1.3 Montserrat,sans-serif;color:var(--white)}
+.mark span{display:block;font:17px "Libre Caslon Text",Georgia,serif;color:var(--gold)}
+.links{display:flex;flex-wrap:wrap;gap:4px 26px;margin-left:auto;align-items:center}
+.links a{text-decoration:none;font-size:14px;padding:8px 0;border-bottom:1px solid transparent}
+.links a:hover{border-color:var(--gold)}
+.links .btn{padding:10px 20px;min-height:40px;border-bottom:1px solid var(--gold)}
+.menu{display:none;margin-left:auto;background:none;border:1px solid var(--gold);color:var(--gold);font:600 14px Montserrat,sans-serif;min-height:44px;padding:0 18px}
+/* opening */
+.open{padding:clamp(48px,7vw,96px) max(5vw,16px) clamp(36px,5vw,56px)}
+.open .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 64px;align-items:end}
+.open .frat{font:500 clamp(15px,1.5vw,18px)/1.3 Montserrat,sans-serif;margin:0 0 14px}
+.open h1{font:clamp(46px,7vw,92px)/1 "Libre Caslon Display",Georgia,serif;color:var(--gold);letter-spacing:-.01em}
+.open .side p{font-size:17px;margin-bottom:24px}
+.photo{margin:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.photo img{width:100%;height:clamp(320px,62vh,640px);object-fit:cover;object-position:50% 38%}
+.photo figcaption{max-width:1180px;margin:0 auto;padding:12px max(5vw,16px) 0;font-size:13px;color:var(--cream)}
+.cap-pad{padding-bottom:18px}
+/* figures */
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fig{padding:6px 28px 6px 0;border-left:1px solid var(--rule);padding-left:24px}
+.fig:first-child{border-left:0;padding-left:0}
+.fig strong{display:block;font:clamp(40px,4.6vw,58px)/1 "Libre Caslon Display",Georgia,serif;color:var(--gold);margin-bottom:12px}
+.fig span{display:block;font-size:14px;max-width:24ch}
+/* about */
+.cream{background:var(--cream);color:var(--black)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:clamp(32px,6vw,88px)}
+.aims{border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:22px 0;margin:30px 0 0;font:italic 21px/1.5 "Libre Caslon Text",Georgia,serif;max-width:none}
+.serve h3{font:600 14px Montserrat,sans-serif;margin:8px 0 14px}
+.serve ul{list-style:none;margin:0;padding:0}
+.serve li{font:21px/1 "Libre Caslon Text",Georgia,serif;padding:14px 0;border-top:1px solid color-mix(in srgb,var(--gold) 55%,var(--cream))}
+.serve li:last-child{border-bottom:1px solid color-mix(in srgb,var(--gold) 55%,var(--cream))}
+/* heritage */
+.heritage .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:start}
+.heritage figure{margin:0}
+.heritage figcaption{font-size:13px;color:var(--cream);margin-top:12px}
+.years{list-style:none;margin:0;padding:0}
+.heritage .seal{width:120px;height:auto;margin-bottom:22px}
+.heritage.cream figcaption{color:var(--black)}
+.heritage.cream .years li{border-color:color-mix(in srgb,var(--gold) 55%,var(--cream))}
+.years li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:20px;padding:18px 0;border-top:1px solid var(--rule)}
+.years li:last-child{border-bottom:1px solid var(--rule)}
+.years b{font:400 28px/1 "Libre Caslon Display",Georgia,serif;color:var(--gold)}
+.years p{margin:0;font-size:15px}
+/* programs */
+.list{border-top:1px solid var(--rule)}
+.item{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr) minmax(0,.6fr);gap:12px 40px;padding:28px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.item h3{font:clamp(22px,2.2vw,27px)/1.2 "Libre Caslon Text",Georgia,serif;color:var(--gold)}
+.item p{margin:0;font-size:15px}
+.item .who{font-size:13px;color:var(--cream);text-align:right}
+.programs .intro{margin-bottom:36px}
+/* events */
+.ev{display:grid;grid-template-columns:170px minmax(0,1fr) auto;gap:16px 36px;align-items:center;padding:28px 0;border-top:1px solid var(--black)}
+.ev:last-of-type{border-bottom:1px solid var(--black)}
+.date{font:clamp(28px,3vw,38px)/1 "Libre Caslon Display",Georgia,serif;white-space:nowrap}
+.date small{display:block;font:500 13px Montserrat,sans-serif;margin-top:8px}
+.ev h3{font:24px/1.2 "Libre Caslon Text",Georgia,serif;margin-bottom:6px}
+.ev p{margin:0;font-size:15px}
+/* leadership */
+.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 28px;margin-top:36px}
+.po{margin:0}
+.po img,.po .ph{width:100%;aspect-ratio:4/5;object-fit:cover;border-bottom:1px solid var(--gold)}
+.po .ph{display:flex;align-items:center;justify-content:center;background:#000;border:1px solid var(--rule);font:clamp(36px,4vw,52px)/1 "Libre Caslon Display",Georgia,serif;color:var(--gold)}
+.po figcaption{padding-top:14px}
+.po b{display:block;font:400 20px/1.25 "Libre Caslon Text",Georgia,serif}
+.po figcaption span{display:block;font-size:13px;color:var(--gold);margin-top:4px}
+/* our work */
+.work h2{margin-bottom:10px}
+.work .intro{margin-bottom:36px}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.gal figure{margin:0}
+.gal figure.wide{grid-column:span 2;grid-row:span 2}
+.gal figure.span2{grid-column:span 2}
+.gal img{width:100%;height:240px;object-fit:cover;border-bottom:2px solid var(--gold)}
+.gal figure.wide img{height:543px}
+.gal figcaption,.fly figcaption{font-size:13px;margin-top:10px;line-height:1.45}
+.fly-h{font:clamp(24px,2.6vw,30px)/1.2 "Libre Caslon Display",Georgia,serif;margin:64px 0 22px}
+.fly{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.fly figure{margin:0}
+.fly a{display:block;text-decoration:none}
+.fly img{width:100%;aspect-ratio:9/12;object-fit:cover;object-position:top;box-shadow:0 1px 0 var(--black)}
+.fly b{display:block;font:400 18px/1.3 "Libre Caslon Text",Georgia,serif}
+/* give */
+.give{background:var(--gold);color:var(--black)}
+.give .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:32px 56px;align-items:center}
+.give img{width:clamp(140px,16vw,200px);height:auto}
+.give h2{margin-bottom:14px}
+.give p{font-size:17px}
+/* footer */
+footer{border-top:1px solid var(--gold)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:36px}
+footer h3{font:600 13px Montserrat,sans-serif;color:var(--gold);margin-bottom:14px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:9px;font-size:15px}
+footer li a{text-decoration:none}
+footer li a:hover{color:var(--gold)}
+.motto{font:italic 20px/1.45 "Libre Caslon Text",Georgia,serif;color:var(--cream);margin:18px 0 0}
+.legal{max-width:1180px;margin:44px auto 0;padding-top:22px;border-top:1px solid var(--rule);font-size:13px;color:var(--cream)}
+@media(max-width:1000px){.links{display:none}.links.show{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--black);padding:10px max(5vw,16px) 22px;border-bottom:1px solid var(--gold)}.links.show a{padding:12px 0}.menu{display:block}footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.gal figure.wide{grid-column:span 2;grid-row:auto}.gal figure.wide img{height:300px}.fly{grid-template-columns:repeat(2,minmax(0,1fr))}.open .wrap,.about .wrap,.heritage .wrap{grid-template-columns:minmax(0,1fr)}.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}.fig:nth-child(3){border-left:0;padding-left:0}.item{grid-template-columns:minmax(0,1fr)}.fh-top{grid-template-columns:minmax(0,1fr)}.crest-lg{width:170px}.jewels li{grid-template-columns:44px minmax(0,1fr)}.jewels p{grid-column:2}.item .who{text-align:left}.ev{grid-template-columns:minmax(0,1fr)}.ev .btn{justify-self:start}.board{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 18px}.give .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.gal,.fly{grid-template-columns:minmax(0,1fr)}.gal figure.wide,.gal figure.span2{grid-column:auto}.mark small{display:none}.emb img{height:40px}.emb .s{display:none}.emb i{display:none}footer .wrap{grid-template-columns:minmax(0,1fr)}.photo img{height:300px}.figs .wrap{grid-template-columns:minmax(0,1fr)}.fig{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:20px}.fig:first-child{border-top:0}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="in">
+    <a class="mark" href="#top" aria-label="Alpha Phi Alpha Fraternity, Inc., Zeta Epsilon Lambda Chapter, home">
+      <span class="emb"><img src="img/crest.png" alt="" width="598" height="900"><i></i><img class="s" src="img/seal.webp" alt="" width="491" height="488"></span>
+      <span class="txt"><small>Alpha Phi Alpha Fraternity, Inc.®</small><span>Zeta Epsilon Lambda Chapter</span></span>
+    </a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="#about">About</a><a href="#fraternity">History</a><a href="#programs">Programs</a><a href="#events">Events</a><a href="#leadership">Leadership</a><a href="#work">Our work</a><a href="#contact">Contact</a>
+      <a class="btn solid" href="https://www.zeffy.com/en-US/donation-form/0f408572-5643-4180-869f-eeedfaf37b6d">Donate</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="open" aria-label="Welcome">
+  <div class="wrap">
+    <div>
+      <p class="frat">Alpha Phi Alpha Fraternity, Inc.®</p>
+      <h1>Zeta Epsilon Lambda Chapter</h1>
+    </div>
+    <div class="side">
+      <div class="lockup"><img class="c" src="img/crest.png" alt="Alpha Phi Alpha Fraternity, Inc. Coat of Arms" width="598" height="900"><i></i><img class="s" src="img/seal.webp" alt="Zeta Epsilon Lambda Chapter seal" width="491" height="488"></div>
+      <p>An alumni chapter of professional men serving Monmouth and Ocean Counties, New Jersey, since 1955.</p>
+      <div class="row"><a class="btn solid" href="#programs">Our programs</a><a class="btn line" href="#contact">Get involved</a></div>
+    </div>
+  </div>
+</section>
+
+<figure class="photo cap-pad">
+  <img src="img/brothers.jpg" alt="Brothers of Zeta Epsilon Lambda Chapter in suits, seated and standing before an Alpha Phi Alpha Fraternity, Inc. banner" width="1800" height="1182">
+  <figcaption>Brothers of Zeta Epsilon Lambda Chapter, across generations.</figcaption>
+</figure>
+
+<section class="figs band" aria-label="The chapter at a glance">
+  <div class="wrap">
+    <div class="fig"><strong>1955</strong><span>Chartered April 4 in Red Bank by twenty-one brothers</span></div>
+    <div class="fig"><strong>1988</strong><span>General Organization Alumni Chapter of the Year</span></div>
+    <div class="fig"><strong>Ten</strong><span>Consecutive New Jersey chapter titles, 1986 to 1995</span></div>
+    <div class="fig"><strong>Seven</strong><span>Scholarships awarded across five named awards in 2026</span></div>
+  </div>
+</section>
+
+<section class="about cream band" id="about">
+  <div class="wrap">
+    <div>
+      <h2>Who we are</h2>
+      <p class="lede">Chartered on April 4, 1955, Alpha Phi Alpha Fraternity, Inc., Zeta Epsilon Lambda Chapter has served Monmouth and Ocean Counties for more than seventy years.</p>
+      <p>Our brothers are professionals, educators, and community leaders committed to mentoring young people, expanding access to college, and strengthening the communities we call home. We carry that work forward through scholarships, youth mentorship, voter education, and service across the Jersey Shore.</p>
+      <p class="aims">Alpha Phi Alpha Fraternity, Inc. develops leaders, promotes brotherhood and academic excellence, while providing service and advocacy for our communities.</p>
+    </div>
+    <aside class="serve" aria-label="Where we serve">
+      <h3>Where we serve</h3>
+      <ul><li>Red Bank</li><li>Asbury Park</li><li>Long Branch</li><li>Neptune</li><li>West Long Branch</li><li>Monmouth and Ocean Counties</li></ul>
+    </aside>
+  </div>
+</section>
+
+<section class="fh band" id="fraternity">
+  <div class="wrap">
+    <div class="fh-top">
+      <img class="crest-lg" src="img/crest.png" alt="Alpha Phi Alpha Fraternity, Inc. Coat of Arms" width="598" height="900">
+      <div>
+        <p class="kicker">Alpha Phi Alpha Fraternity, Inc.®</p>
+        <h2>Founded December 4, 1906</h2>
+        <p class="lede">At Cornell University in Ithaca, New York, seven college men founded the first intercollegiate Greek-letter fraternity established for African American men.</p>
+        <p>What began in 1905 as a study and support circle for Black students at Cornell became a brotherhood that has shaped American life for more than a century. Its brothers include Dr. Martin Luther King Jr., Justice Thurgood Marshall, and Olympian Jesse Owens, and it continues to develop leaders through scholarship, service, and advocacy.</p>
+        <p class="aims">Manly Deeds, Scholarship, and Love for All Mankind.</p>
+      </div>
+    </div>
+    <div class="jh">
+      <h3>The Seven Jewels</h3>
+      <p>The founders of Alpha Phi Alpha are known as the Jewels of the Fraternity.</p>
+    </div>
+    <ol class="jewels">
+      <li><span class="n">I</span><h4>Henry Arthur Callis<span class="yr">1887–1974</span></h4><p>Physician and Howard University professor of medicine. Often called the philosopher of the founders, he helped name the Fraternity and was the only Jewel to serve as General President.</p></li>
+      <li><span class="n">II</span><h4>Charles Henry Chapman<span class="yr">1870–1934</span></h4><p>Professor of agriculture at what is now Florida A&amp;M University, where he helped found Beta Nu Chapter. He chaired Alpha Chapter's first committees on initiation and organization.</p></li>
+      <li><span class="n">III</span><h4>Eugene Kinckle Jones<span class="yr">1885–1954</span></h4><p>First executive secretary of the National Urban League. He organized the Fraternity's first chapters beyond Cornell, helped name the Fraternity, and helped write its ritual.</p></li>
+      <li><span class="n">IV</span><h4>George Biddle Kelley<span class="yr">1884–1962</span></h4><p>The first African American engineer registered in New York State and the strongest early champion of the fraternity idea. He served as Alpha Chapter's first president.</p></li>
+      <li><span class="n">V</span><h4>Nathaniel Allison Murray<span class="yr">1884–1959</span></h4><p>An educator in the Washington, D.C. public schools, much of his career at Armstrong Vocational High School. He served on Alpha Chapter's first committee on organization.</p></li>
+      <li><span class="n">VI</span><h4>Robert Harold Ogle<span class="yr">1886–1936</span></h4><p>A pioneer on Capitol Hill as a staff member of the U.S. Senate Committee on Appropriations. He proposed the Fraternity's colors, black and old gold, and was Alpha Chapter's first secretary.</p></li>
+      <li><span class="n">VII</span><h4>Vertner Woodson Tandy<span class="yr">1885–1949</span></h4><p>New York's first registered Black architect. He designed the Fraternity pin, served as Alpha Chapter's first treasurer, and led the effort to incorporate the Fraternity.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="heritage cream band" id="heritage">
+  <div class="wrap">
+    <figure>
+      <img src="img/charter-1957.jpg" alt="Charter members of Zeta Epsilon Lambda Chapter in tuxedos, photographed in 1957" width="1400" height="787">
+      <figcaption>Charter members of Zeta Epsilon Lambda Chapter, pictured in 1957.</figcaption>
+    </figure>
+    <div>
+      <img class="seal" src="img/seal.webp" alt="Zeta Epsilon Lambda Chapter seal" width="491" height="488">
+      <h2>Seventy years on the Jersey Shore</h2>
+      <ol class="years">
+        <li><b>1955</b><p>Twenty-one brothers from Red Bank, Asbury Park, and Long Branch charter the chapter. Brother Dr. James W. Parker Jr. serves as its first president.</p></li>
+        <li><b>1986</b><p>The chapter begins a run of ten consecutive New Jersey chapter titles.</p></li>
+        <li><b>1988</b><p>Named Alpha Phi Alpha General Organization Alumni Chapter of the Year, with three straight Eastern Region titles from 1988 to 1990.</p></li>
+        <li><b>Today</b><p>A new generation of brothers continues the work through mentoring, scholarships, and service.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="programs band" id="programs">
+  <div class="wrap">
+    <h2>Our programs</h2>
+    <p class="intro">Through Alpha Phi Alpha's national Go-To-High School, Go-To-College initiative, we invest in young people from elementary school through college.</p>
+    <div class="list">
+      <div class="item"><h3>Alpha Leaders of Tomorrow</h3><p>Saturday sessions at Thurgood Marshall Elementary covering life skills, financial literacy, social-emotional learning, and citizenship.</p><span class="who">Grades 3 to 6</span></div>
+      <div class="item"><h3>Empowering Young Black Men</h3><p>Year-round mentoring at Monmouth University, Long Branch High School, and Neptune High School, focused on college and career readiness.</p><span class="who">High school and college</span></div>
+      <div class="item"><h3>SAT Preparation</h3><p>Test preparation that helps students raise their scores and strengthen their college applications.</p><span class="who">College-bound students</span></div>
+      <div class="item"><h3>Scholarships</h3><p>Each year the Servants of All Foundation awards named scholarships to college-bound students across Monmouth and Ocean Counties.</p><span class="who">Servants of All Foundation</span></div>
+      <div class="item"><h3>A Voteless People Is a Hopeless People</h3><p>Voter education, registration, and get-out-the-vote work with community partners across the shore.</p><span class="who">National program</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="events cream band" id="events">
+  <div class="wrap">
+    <h2>Upcoming events</h2>
+    <div class="ev">
+      <div class="date">December 11<small>Friday, 6:00 to 8:00 PM</small></div>
+      <div><h3>Link-Up at the Shore: Holiday Bowl</h3><p>Hosted by the NPHC of Monmouth and Ocean Counties at Bradley Beach Bowl, 1217 Main Street, Bradley Beach. Tickets are $25 and close December 9.</p></div>
+      <a class="btn ink" href="https://www.zeffy.com/en-US/ticketing/link-up-at-the-shore-holiday-bowl">Tickets</a>
+    </div>
+    <div class="ev">
+      <div class="date">January 16 to 17<small>2027</small></div>
+      <div><h3>MLK Weekend of Service</h3><p>Service and community programs honoring Brother Martin Luther King Jr. Details to follow.</p></div>
+      <a class="btn ink" href="#contact">Volunteer</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="leadership">
+  <div class="wrap">
+    <h2>Chapter leadership</h2>
+    <p class="intro">The executive board of Alpha Phi Alpha Fraternity, Inc., Zeta Epsilon Lambda Chapter.</p>
+    <div class="board">
+      <figure class="po"><img src="img/officers/autry.jpg" alt="Brother Wayne Autry, Esq., President" width="600" height="750" loading="lazy"><figcaption><b>Wayne Autry, Esq.</b><span>President</span></figcaption></figure>
+      <figure class="po"><img src="img/officers/tidwell.jpg" alt="Brother David Tidwell, Vice President" width="600" height="750" loading="lazy"><figcaption><b>David Tidwell</b><span>Vice President</span></figcaption></figure>
+      <figure class="po"><img src="img/officers/jones.jpg" alt="Brother Isiah Jones, Recording Secretary" width="600" height="750" loading="lazy"><figcaption><b>Isiah Jones</b><span>Recording Secretary</span></figcaption></figure>
+      <figure class="po"><img src="img/officers/hubbard.jpg" alt="Brother Milton Hubbard, Treasurer" width="600" height="750" loading="lazy"><figcaption><b>Milton Hubbard</b><span>Treasurer</span></figcaption></figure>
+      <figure class="po"><img src="img/officers/morgan.jpg" alt="Brother Kenneth Morgan, Historian" width="600" height="750" loading="lazy"><figcaption><b>Kenneth Morgan</b><span>Historian</span></figcaption></figure>
+      <figure class="po"><span class="ph" aria-hidden="true">CB</span><figcaption><b>Cecil Bright</b><span>Chaplain</span></figcaption></figure>
+      <figure class="po"><img src="img/officers/sherrer.jpg" alt="Brother Lydell Sherrer, Parliamentarian" width="600" height="750" loading="lazy"><figcaption><b>Lydell Sherrer</b><span>Parliamentarian</span></figcaption></figure>
+      <figure class="po"><span class="ph" aria-hidden="true">JJ</span><figcaption><b>Jason A. Jones</b><span>Editor &amp; Associate Editor of the Sphinx</span></figcaption></figure>
+      <figure class="po"><img src="img/officers/smith.jpg" alt="Brother Dr. Vernon Smith, Director of Intake" width="600" height="750" loading="lazy"><figcaption><b>Dr. Vernon Smith</b><span>Director of Intake</span></figcaption></figure>
+      <figure class="po"><img src="img/officers/dorsey.jpg" alt="Brother John Dorsey, Sergeant at Arms" width="600" height="750" loading="lazy"><figcaption><b>John Dorsey</b><span>Sergeant at Arms</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="work cream band" id="work">
+  <div class="wrap">
+    <h2>Our work in the community</h2>
+    <p class="intro">Fundraisers, service and fellowship across Monmouth and Ocean Counties, alongside our partners in the National Pan-Hellenic Council.</p>
+    <div class="gal">
+      <figure class="wide"><img src="img/work/golf.jpg" alt="Brothers of Zeta Epsilon Lambda Chapter gathered in black and gold before Alpha Phi Alpha banners" width="1400" height="1050" loading="lazy"><figcaption>Brothers at Drive Fore the Next Gen, our scholarship fundraiser at Topgolf Edison, October 2026.</figcaption></figure>
+      <figure><img src="img/work/newbrothers.jpg" alt="Five college Brothers from Monmouth University in jackets bearing the Alpha Phi Alpha crest" width="1290" height="1288" loading="lazy"><figcaption>Our college Brothers at Monmouth University.</figcaption></figure>
+      <figure><img src="img/work/harvest.jpg" alt="Members of National Pan-Hellenic Council organizations at a community candy table" width="1106" height="796" loading="lazy"><figcaption>With our NPHC partners at Harvest Fest.</figcaption></figure>
+      <figure><img src="img/work/loversfriends.jpg" alt="Raffle baskets on a table draped with the Zeta Epsilon Lambda Chapter banner" width="1400" height="934" loading="lazy"><figcaption>Raffle baskets at Lovers &amp; Friends, a chapter fundraiser.</figcaption></figure>
+      <figure><img src="img/work/sonsofallen.jpg" alt="Four men in a church sanctuary holding an award and a medal" width="1270" height="1170" loading="lazy"><figcaption>With the Sons of Allen at an awards service.</figcaption></figure>
+      <figure><img src="img/work/spring2026.jpg" alt="Four Brothers in black suits giving the Alpha Phi Alpha hand sign" width="1040" height="780" loading="lazy"><figcaption>Our Spring 2026 line, the chapter's newest Brothers.</figcaption></figure>
+    </div>
+    <h3 class="fly-h">From our events</h3>
+    <div class="fly">
+      <figure><a href="img/flyers/drive-fore-the-next-gen.jpg"><img src="img/flyers/drive-fore-the-next-gen.jpg" alt="Flyer for Drive Fore the Next Gen at Topgolf Edison" width="900" height="1165" loading="lazy"></a><figcaption><b>Drive Fore the Next Gen</b>Scholarship fundraiser, October 2026</figcaption></figure>
+      <figure><a href="img/flyers/legacy-brunch.jpg"><img src="img/flyers/legacy-brunch.jpg" alt="Flyer for The Legacy Brunch celebrating 70 years of brotherhood" width="900" height="1274" loading="lazy"></a><figcaption><b>The Legacy Brunch</b>Celebrating 70 years of Brotherhood, April 12, 2025</figcaption></figure>
+      <figure><a href="img/flyers/holiday-bowl.jpg"><img src="img/flyers/holiday-bowl.jpg" alt="Flyer for Link-Up at the Shore: Holiday Bowl" width="900" height="1164" loading="lazy"></a><figcaption><b>Link-Up at the Shore: Holiday Bowl</b>Coming up December 11 with the NPHC</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="give band" id="give">
+  <div class="wrap">
+    <img src="img/soaf.jpg" alt="Servants of All Foundation logo" width="520" height="520">
+    <div>
+      <h2>Support our scholars</h2>
+      <p>Your gift to the Servants of All Foundation funds scholarships for college-bound students in Monmouth and Ocean Counties. In 2026, the Foundation awarded seven scholarships across five named awards.</p>
+      <div class="row"><a class="btn ink" href="https://www.zeffy.com/en-US/donation-form/0f408572-5643-4180-869f-eeedfaf37b6d">Donate to the Foundation</a><a class="btn ink" href="#contact">Scholarship information</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="lockup"><img class="c" src="img/crest.png" alt="Alpha Phi Alpha Fraternity, Inc. Coat of Arms" width="598" height="900" style="height:110px"><i></i><img class="s" src="img/seal.webp" alt="Zeta Epsilon Lambda Chapter seal" width="491" height="488" style="height:96px"></div>
+      <a class="mark" href="#top"><span class="txt"><small>Alpha Phi Alpha Fraternity, Inc.®</small><span>Zeta Epsilon Lambda Chapter</span></span></a>
+      <p class="motto">First of All, Servants of All, We Shall Transcend All.</p>
+      <div class="row" style="margin-top:22px"><a class="btn line" href="https://www.instagram.com/jerseyshorealphas/" rel="noopener">Follow on Instagram</a><a class="btn line" href="https://www.facebook.com/jerseyshorealphas" rel="noopener">Follow on Facebook</a></div>
+    </div>
+    <div><h3>Explore</h3><ul><li><a href="#about">About</a></li><li><a href="#fraternity">Fraternity history</a></li><li><a href="#heritage">Chapter history</a></li><li><a href="#programs">Programs</a></li><li><a href="#events">Events</a></li><li><a href="#leadership">Leadership</a></li></ul></div>
+    <div><h3>Get involved</h3><ul><li><a href="https://www.zeffy.com/en-US/donation-form/0f408572-5643-4180-869f-eeedfaf37b6d">Donate</a></li><li><a href="#give">Scholarships</a></li><li><a href="#events">Volunteer</a></li></ul></div>
+    <div><h3>Contact</h3><ul><li>info@zelalphas.org</li><li>Monmouth and Ocean Counties, New Jersey</li><li><a href="https://www.instagram.com/jerseyshorealphas/" rel="noopener">Instagram @jerseyshorealphas</a></li><li><a href="https://www.facebook.com/jerseyshorealphas" rel="noopener">Facebook: Jersey Shore Alphas</a></li><li><a href="https://apa1906.net">Alpha Phi Alpha Fraternity, Inc.®</a></li></ul></div>
+  </div>
+  <p class="legal">© 2026 Alpha Phi Alpha Fraternity, Inc.®, Zeta Epsilon Lambda Chapter. Chartered April 4, 1955.</p>
+</footer>
+
+<script>
+{
+  const btn=document.getElementById('menuBtn'),links=document.getElementById('links');
+  btn.addEventListener('click',()=>{const o=links.classList.toggle('show');btn.setAttribute('aria-expanded',o)});
+  links.addEventListener('click',e=>{if(e.target.tagName==='A'){links.classList.remove('show');btn.setAttribute('aria-expanded','false')}});
+}
+</script>
+</body>
+</html>
