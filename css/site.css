@@ -263,3 +263,8 @@ footer li a:hover{color:var(--gold)}
 .ev-photos figcaption{font-size:13px;margin-top:10px}
 .mlk-aside .btn{margin-top:4px}
 @media(max-width:560px){.ev-photos{grid-template-columns:minmax(0,1fr)}}
+
+.mlk-flyers.full img{aspect-ratio:auto;height:auto}
+.aside-photo{margin:20px 0 0}
+.aside-photo img{width:100%;height:auto;display:block;border-bottom:2px solid var(--gold)}
+.aside-photo figcaption{font-size:13px;margin-top:10px}
