@@ -248,3 +248,9 @@ footer li a:hover{color:var(--gold)}
 .mlk-photos.two img{height:460px}
 .mlk-photos figcaption{font-size:13px;margin-top:10px}
 @media(max-width:820px){.mlk-part{grid-template-columns:minmax(0,1fr)}.mlk-photos .wide img{height:260px}.mlk-photos.two{grid-template-columns:minmax(0,1fr)}.mlk-photos.two img{height:300px}.mlk-photos img{height:180px}}
+
+/* group photos: never crop people off the sides */
+.photo.full img,.gal figure.full img,.mlk-photos figure.full img{height:auto!important;aspect-ratio:auto}
+.mlk-photos.two{align-items:start}
+.mlk-photos.two figure:not(.full) img{height:auto!important;aspect-ratio:2/3}
+@media(max-width:820px){.gal figure.wide img{height:auto}}
