@@ -191,3 +191,18 @@ footer li a:hover{color:var(--gold)}
 @media(max-width:820px){.hist-open .wrap,.charter .wrap,.today .wrap{grid-template-columns:minmax(0,1fr)}.honors .wrap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}.honors .fig:nth-child(4){border-left:0;padding-left:0}.led li{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.names{columns:1}.era .years li{grid-template-columns:72px minmax(0,1fr)}.era .years b{font-size:22px}.honors .wrap{grid-template-columns:minmax(0,1fr)}.honors .fig{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:18px}.honors .fig:nth-of-type(1){border-top:0}}
 
+
+/* 2026 scholarship awards */
+.sch-group{margin:0 0 8px}
+.sch-group img{width:100%;height:auto;display:block;border-bottom:2px solid var(--gold)}
+.sch-group figcaption,.sch-gal figcaption{font-size:13px;margin-top:10px;color:var(--cream)}
+.awards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px;border-top:1px solid var(--gold);margin:44px 0 48px}
+.aw{padding:24px 0;border-bottom:1px solid var(--rule)}
+.aw.wide{grid-column:1/-1}
+.aw h3{font:clamp(20px,2vw,24px)/1.25 "Libre Caslon Text",Georgia,serif;color:var(--gold);margin:0 0 12px}
+.aw p{margin:0 0 12px}.aw p:last-child{margin-bottom:0}
+.aw b{font-weight:600;font-size:17px}
+.aw span{display:block;font-size:14px;color:var(--cream);margin-top:2px}
+.sch-gal img{object-position:center 30%}
+.sch-cta{margin-top:40px}
+@media(max-width:760px){.awards{grid-template-columns:1fr}}
