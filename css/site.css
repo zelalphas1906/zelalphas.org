@@ -254,3 +254,12 @@ footer li a:hover{color:var(--gold)}
 .mlk-photos.two{align-items:start}
 .mlk-photos.two figure:not(.full) img{height:auto!important;aspect-ratio:2/3}
 @media(max-width:820px){.gal figure.wide img{height:auto}}
+
+/* event photo grids: no cropping */
+.ev-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-content:start;align-items:start}
+.ev-photos figure{margin:0}
+.ev-photos .wide{grid-column:1/-1}
+.ev-photos img{width:100%;height:auto;display:block;border-bottom:2px solid var(--gold)}
+.ev-photos figcaption{font-size:13px;margin-top:10px}
+.mlk-aside .btn{margin-top:4px}
+@media(max-width:560px){.ev-photos{grid-template-columns:minmax(0,1fr)}}
