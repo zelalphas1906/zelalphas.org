@@ -38,3 +38,6 @@ This repository belongs to the chapter account (zelalphas1906), not to any indiv
 
 - Replace `img/crest.png` with the official Coat of Arms file from the General Office.
 - Point zelalphas.org at GitHub Pages in Squarespace DNS. Change only the website records; leave the MX (email) records alone.
+
+## Cache busting
+When you change `css/site.css` or `js/site.js`, bump the `?v=` value on the `<link>` and `<script>` tags in every HTML page (for example `?v=20261201a`) so visitors get the new file right away.
