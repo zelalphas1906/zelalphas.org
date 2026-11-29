@@ -207,3 +207,11 @@ footer li a:hover{color:var(--gold)}
 .sch-gal img{object-position:center 30%}
 .sch-cta{margin-top:40px}
 @media(max-width:760px){.awards{grid-template-columns:1fr}}
+
+/* college Brothers */
+.college{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center;margin-top:64px;padding-top:56px;border-top:1px solid var(--black)}
+.college figure{margin:0}
+.college img{width:100%;height:auto;display:block;border-bottom:2px solid var(--gold)}
+.college h3{font:clamp(26px,2.8vw,34px)/1.15 "Libre Caslon Display",Georgia,serif;margin:0 0 16px}
+.college p{margin:0 0 24px}
+@media(max-width:820px){.college{grid-template-columns:minmax(0,1fr)}}
