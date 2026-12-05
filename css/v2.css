@@ -95,3 +95,29 @@
 .form-alt{margin:18px 0 0;font-size:14px;color:var(--cream);text-align:center;max-width:none}
 .form-alt a{color:var(--gold)}
 @media(max-width:640px){.formsec{padding-inline:0}.form-frame iframe{height:2150px}.form-alt{padding-inline:16px}}
+
+/* on-page contact form (posts to the chapter Google Form) */
+.zform{display:flex;flex-direction:column;gap:22px}
+.zform .f2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.fld{margin:0;max-width:none;display:flex;flex-direction:column;gap:8px;border:0;padding:0;min-width:0}
+.fld label,.fld legend{font:600 14px/1.4 Montserrat,sans-serif;color:var(--cream);padding:0}
+.fld i{font-style:normal;font-weight:500;color:var(--gold);margin-left:6px;font-size:12px}
+.fld input,.fld textarea{width:100%;background:#111;color:var(--white);border:1px solid var(--rule);border-radius:0;padding:14px 16px;font:16px/1.5 Montserrat,sans-serif}
+.fld input::placeholder{color:#8f8f8f}
+.fld input:focus,.fld textarea:focus{outline:2px solid var(--gold);outline-offset:0;border-color:var(--gold)}
+.opts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:6px}
+.opt{display:flex;align-items:flex-start;gap:12px;padding:12px 14px;border:1px solid var(--rule);background:#111;cursor:pointer;font:500 15px/1.4 Montserrat,sans-serif;color:var(--white)}
+.opt input{accent-color:#B8860B;width:18px;height:18px;margin:1px 0 0;flex:none}
+.opt:has(input:checked){border-color:var(--gold)}
+.opt:has(input:focus-visible){outline:2px solid var(--gold)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ferr{margin:0;color:var(--cream);font-weight:600;max-width:none}
+.ferr:empty{display:none}
+.zform .btn{align-self:flex-start;min-width:200px;cursor:pointer}
+.zform .btn:disabled{opacity:.7;cursor:wait}
+.zform .form-alt{text-align:left}
+.zthanks{border-top:3px solid var(--gold);padding-top:28px}
+.zthanks h2{margin-bottom:12px}
+@media(max-width:640px){.zform .f2,.opts{grid-template-columns:minmax(0,1fr)}.formsec{padding-inline:max(5vw,16px)}}
+.fld .opt{padding:12px 14px;min-height:48px;align-items:center;font:500 15px/1.4 Montserrat,sans-serif;color:var(--white)}
+.zform .form-alt{padding-inline:0}

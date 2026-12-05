@@ -26,8 +26,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=20261205b">
-<link rel="stylesheet" href="css/v2.css?v=20261205b">
+<link rel="stylesheet" href="css/site.css?v=20261205c">
+<link rel="stylesheet" href="css/v2.css?v=20261205c">
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
@@ -57,12 +57,44 @@
 
 <section class="formsec band" id="form" aria-label="Send the chapter a message">
   <div class="wrap">
-    <div class="form-frame">
-      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdjWMrJJfI8VRO1OqlTs-ZxbFSj9ex4xVIIzZbJ0qDI7mQ5iw/viewform?embedded=true" title="Contact the Chapter form" loading="lazy">Loading the form…</iframe>
+    <form class="zform" id="zform" action="https://docs.google.com/forms/d/e/1FAIpQLSdjWMrJJfI8VRO1OqlTs-ZxbFSj9ex4xVIIzZbJ0qDI7mQ5iw/formResponse" method="POST" novalidate>
+      <div class="f2">
+        <p class="fld"><label for="f-name">Your name <i>required</i></label><input id="f-name" name="entry.1203444460" type="text" autocomplete="name" required></p>
+        <p class="fld"><label for="f-email">Email <i>required</i></label><input id="f-email" name="entry.1216466655" type="email" autocomplete="email" required></p>
+      </div>
+      <p class="fld"><label for="f-phone">Phone <i>optional, only if you would like a call back</i></label><input id="f-phone" name="entry.357005049" type="tel" autocomplete="tel"></p>
+      <fieldset class="fld"><legend>What is this about? <i>required</i></legend><div class="opts"><label class="opt"><input type="radio" name="entry.269460654" value="Partnership (church, school, business or Divine Nine chapter)" required><span>Partnership (church, school, business or Divine Nine chapter)</span></label><label class="opt"><input type="radio" name="entry.269460654" value="I am a Brother looking for a chapter home" required><span>I am a Brother looking for a chapter home</span></label><label class="opt"><input type="radio" name="entry.269460654" value="Alpha Leaders of Tomorrow (ALOT)" required><span>Alpha Leaders of Tomorrow (ALOT)</span></label><label class="opt"><input type="radio" name="entry.269460654" value="Empowering Young Black Males (EYBM)" required><span>Empowering Young Black Males (EYBM)</span></label><label class="opt"><input type="radio" name="entry.269460654" value="Volunteering" required><span>Volunteering</span></label><label class="opt"><input type="radio" name="entry.269460654" value="Scholarships or giving" required><span>Scholarships or giving</span></label><label class="opt"><input type="radio" name="entry.269460654" value="Media or event invitation" required><span>Media or event invitation</span></label><label class="opt"><input type="radio" name="entry.269460654" value="Something else" required><span>Something else</span></label></div></fieldset>
+      <p class="fld"><label for="f-chapter">For Brothers: chapter of initiation and year <i>optional</i></label><input id="f-chapter" name="entry.1921001446" type="text" placeholder="Example: Beta Chapter, Spring 2012"></p>
+      <p class="fld"><label for="f-msg">Your message <i>required</i></label><textarea id="f-msg" name="entry.1214821191" rows="6" required></textarea></p>
+      <p class="hp" aria-hidden="true"><label for="f-web">Leave this empty</label><input id="f-web" name="website" type="text" tabindex="-1" autocomplete="off"></p>
+      <p class="ferr" id="ferr" role="alert"></p>
+      <button class="btn solid" type="submit">Send message</button>
+      <p class="form-alt">Prefer email? Write to <b>info@zelalphas.org</b> from any email account.</p>
+    </form>
+    <div class="zthanks" id="zthanks" tabindex="-1" hidden>
+      <p class="eyebrow">Message sent</p>
+      <h2>Thank you.</h2>
+      <p class="lede">Your message is with the chapter, and a Brother will respond within 48 hours.</p>
     </div>
-    <p class="form-alt">Form not loading? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdjWMrJJfI8VRO1OqlTs-ZxbFSj9ex4xVIIzZbJ0qDI7mQ5iw/viewform" rel="noopener">Open it in a new page</a>, or email <b>info@zelalphas.org</b> from any email account.</p>
   </div>
 </section>
+<script>
+(function(){
+  var f=document.getElementById('zform'),err=document.getElementById('ferr'),ok=document.getElementById('zthanks');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(f.website.value){return;}
+    var bad=[].slice.call(f.querySelectorAll('[required]')).filter(function(x){return x.type==='radio'?!f.querySelector('input[name="'+x.name+'"]:checked'):!x.checkValidity();});
+    if(bad.length){err.textContent='Please fill in your name, a valid email, what this is about, and your message.';bad[0].focus();return;}
+    err.textContent='';
+    var data=new URLSearchParams();
+    [].slice.call(f.elements).forEach(function(x){if(!x.name||x.name==='website')return;if(x.type==='radio'&&!x.checked)return;if(x.value)data.append(x.name,x.value);});
+    var b=f.querySelector('button');b.disabled=true;b.textContent='Sending…';
+    fetch(f.action,{method:'POST',mode:'no-cors',body:data}).then(function(){f.hidden=true;ok.hidden=false;ok.focus();})
+    .catch(function(){b.disabled=false;b.textContent='Send message';err.textContent='Your message did not go through. Please try again, or email info@zelalphas.org.';});
+  });
+})();
+</script>
 <section class="led cream band" aria-label="What to write us about">
   <div class="wrap">
     <h2>What to write us about</h2>
@@ -87,6 +119,6 @@
   <p class="legal">© 2026 Alpha Phi Alpha Fraternity, Inc.®, Zeta Epsilon Lambda Chapter. Chartered April 4, 1955.</p>
 </footer>
 
-<script src="js/site.js?v=20261205b"></script>
+<script src="js/site.js?v=20261205c"></script>
 </body>
 </html>
