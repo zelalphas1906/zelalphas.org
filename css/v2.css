@@ -1,0 +1,89 @@
+/* v2 relaunch layer (Dec 2026): "Black Tie". Loads after site.css.
+   Black ground, Old Gold accents, Cream reading sections, color photography.
+   Brand: chapter name only in Old Gold or Black. Gold text only on black (gold on cream fails contrast). */
+
+/* skip link */
+.skip{position:absolute;left:-9999px;top:0;z-index:60;background:var(--gold);color:#000;padding:12px 18px;font:600 14px Montserrat,sans-serif;text-decoration:none}
+.skip:focus{left:12px;top:12px}
+
+/* Coming up strip */
+.tick{background:var(--gold);color:#000}
+.tick .in{max-width:1280px;margin:0 auto;padding:10px max(5vw,16px);display:flex;flex-wrap:wrap;align-items:center;gap:8px 32px;font:500 13px/1.4 Montserrat,sans-serif}
+.tick b{font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.tick ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 28px}
+.tick a{color:#000;text-decoration:none}
+.tick a:hover{text-decoration:underline}
+.tick time{font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+.tick .all{margin-left:auto;font-weight:700}
+.tick a:focus-visible{outline-color:#000}
+.links a[aria-current=page]{border-color:var(--gold)}
+.links a.btn[aria-current=page]{background:transparent;color:var(--gold)}
+
+/* shared bits */
+.eyebrow{display:block;font:600 12px/1.3 Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 14px;max-width:none}
+.page-head{padding:clamp(56px,8vw,104px) max(5vw,16px) clamp(36px,5vw,56px);border-bottom:1px solid var(--rule)}
+.page-head h1{font:clamp(44px,6.4vw,84px)/1.02 "Libre Caslon Display",Georgia,serif;color:var(--cream);max-width:18ch;letter-spacing:-.01em}
+.page-head .lede{margin:22px 0 0;color:var(--cream)}
+.wrap.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+
+/* front page hero */
+.hero{padding:clamp(56px,8vw,104px) max(5vw,16px) clamp(40px,5vw,60px);text-align:center}
+.hero .k{font:600 13px/1.6 Montserrat,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:0 auto 22px;max-width:none}
+.hero h1{font:clamp(46px,7.4vw,96px)/1 "Libre Caslon Display",Georgia,serif;color:var(--cream);max-width:14ch;margin:0 auto 24px;letter-spacing:-.01em}
+.hero .sub{font-size:clamp(17px,1.6vw,20px);color:var(--cream);margin:0 auto 32px;max-width:46ch}
+.hero .row{justify-content:center}
+.hero-photo{margin:0;border-top:1px solid var(--rule)}
+.hero-photo img{width:100%;height:auto}
+.hero-photo figcaption{max-width:1180px;margin:0 auto;padding:12px max(5vw,16px) 0;font:italic 15px/1.5 "Libre Caslon Text",Georgia,serif;color:var(--cream)}
+
+/* 2026 at a glance */
+.glance .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:40px}
+.glance h2{margin:0}
+.glance .src{font:italic 15px/1.5 "Libre Caslon Text",Georgia,serif;color:var(--cream);margin:0;max-width:42ch}
+.glance .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,52px);align-items:start}
+.glance figure{margin:0}
+.glance figure img{width:100%;height:auto;border-bottom:2px solid var(--gold)}
+.glance figcaption{font-size:13px;color:var(--cream);margin-top:10px}
+.stats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}
+.stats li{border-top:2px solid var(--gold);padding-top:18px}
+.stats b{display:block;font:400 clamp(40px,4.4vw,58px)/1 "Libre Caslon Display",Georgia,serif;color:var(--gold);margin-bottom:12px}
+.stats span{display:block;font-size:15px;line-height:1.5;color:var(--cream)}
+.cream .glance .src,.glance.cream .src,.glance.cream figcaption,.glance.cream .stats span{color:#000}
+.glance.cream .stats b,.glance.cream .eyebrow{color:#000}
+
+/* doorways */
+.doors h2{margin-bottom:32px}
+.doors .big,.doors .small{display:grid;gap:28px;align-items:start}
+.doors .big{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:28px}
+.doors .small{grid-template-columns:repeat(4,minmax(0,1fr))}
+.door{display:flex;flex-direction:column;background:#111;color:var(--cream);text-decoration:none;transition:transform .2s ease}
+.door:hover{transform:translateY(-3px)}
+.door img{width:100%;height:auto}
+.doors .small .door img{aspect-ratio:4/3;object-fit:cover}
+.door .t{display:flex;flex-direction:column;gap:8px;padding:22px 24px 26px;border-top:3px solid var(--gold)}
+.door .h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font:clamp(24px,2.4vw,30px)/1.1 "Libre Caslon Display",Georgia,serif}
+.door .h::after{content:"→";font:600 20px Montserrat,sans-serif;color:var(--gold)}
+.door .d{font-size:15px;line-height:1.55}
+@media (prefers-reduced-motion:reduce){.door{transition:none}.door:hover{transform:none}html{scroll-behavior:auto}}
+
+/* contact band */
+.cta{text-align:center;border-top:1px solid var(--rule)}
+.cta .wrap{display:flex;flex-direction:column;align-items:center;gap:18px}
+.cta h2{max-width:22ch;margin:0 auto}
+.cta .eyebrow{margin:0}
+.cta .mail{font:clamp(24px,3vw,36px)/1.2 "Libre Caslon Text",Georgia,serif;color:var(--cream)}
+.cta .note{color:var(--gold);font-weight:500;margin:0}
+
+/* Brothers page */
+#college .college{margin-top:0;padding-top:0;border-top:0}
+
+/* contrast and focus fixes on cream and gold */
+.cream .gotv .kicker,.cream .mlk-aside .when,.cream .eyebrow{color:#000}
+.cream .years b,.heritage.cream .years b{color:#000}
+.cream a:focus-visible,.cream button:focus-visible,.give a:focus-visible,.tick a:focus-visible{outline:2px solid #000;outline-offset:3px}
+
+@media(max-width:1000px){.doors .small{grid-template-columns:repeat(2,minmax(0,1fr))}.tick .all{margin-left:0}}
+@media(max-width:820px){.glance .grid,.wrap.two,.doors .big{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.doors .small{grid-template-columns:minmax(0,1fr)}.stats{gap:28px 18px}.tick .in{gap:6px 18px}.tick ul{gap:4px 18px}.hero .k{font-size:11px;letter-spacing:.12em}}
+/* phones: keep the Fraternity name before the chapter name in the header */
+@media(max-width:560px){.nav .mark small{display:block;font-size:9px;letter-spacing:.02em}.nav .mark span{font-size:14px}}
