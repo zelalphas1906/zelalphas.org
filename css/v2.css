@@ -121,3 +121,15 @@
 @media(max-width:640px){.zform .f2,.opts{grid-template-columns:minmax(0,1fr)}.formsec{padding-inline:max(5vw,16px)}}
 .fld .opt{padding:12px 14px;min-height:48px;align-items:center;font:500 15px/1.4 Montserrat,sans-serif;color:var(--white)}
 .zform .form-alt{padding-inline:0}
+
+/* 120th anniversary banner (top of every page, above Coming up) */
+.anniv{padding:14px 16px;gap:24px;font-size:15px;letter-spacing:.14em}
+.anniv b{font-weight:800}
+.anniv span{font-size:24px;letter-spacing:.02em}
+.anniv:focus-visible{outline:2px solid #000;outline-offset:-4px}
+/* Coming up strip moves to black under the gold anniversary banner */
+.tick{background:#000;color:var(--cream);border-bottom:1px solid var(--rule)}
+.tick b,.tick time,.tick .all{color:var(--gold)}
+.tick a{color:var(--cream)}
+.tick a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:560px){.anniv{font-size:11px;gap:10px;letter-spacing:.08em;padding:12px 12px}.anniv span{font-size:17px}}
