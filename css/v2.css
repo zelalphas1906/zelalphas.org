@@ -87,3 +87,11 @@
 @media(max-width:560px){.doors .small{grid-template-columns:minmax(0,1fr)}.stats{gap:28px 18px}.tick .in{gap:6px 18px}.tick ul{gap:4px 18px}.hero .k{font-size:11px;letter-spacing:.12em}}
 /* phones: keep the Fraternity name before the chapter name in the header */
 @media(max-width:560px){.nav .mark small{display:block;font-size:9px;letter-spacing:.02em}.nav .mark span{font-size:14px}}
+
+/* contact form (Google Form embed) */
+.formsec .wrap{max-width:780px}
+.form-frame{background:#fff;border-top:3px solid var(--gold)}
+.form-frame iframe{display:block;width:100%;height:1800px;border:0}
+.form-alt{margin:18px 0 0;font-size:14px;color:var(--cream);text-align:center;max-width:none}
+.form-alt a{color:var(--gold)}
+@media(max-width:640px){.formsec{padding-inline:0}.form-frame iframe{height:2150px}.form-alt{padding-inline:16px}}
