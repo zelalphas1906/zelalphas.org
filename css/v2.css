@@ -138,3 +138,7 @@
 .hero-photo.inset{max-width:1180px;margin:clamp(32px,5vw,56px) auto 0;padding:0 max(5vw,16px);border:0}
 .hero-photo.inset img{border-bottom:2px solid var(--gold)}
 .hero-photo.inset figcaption{padding:12px 0 0;max-width:72ch;margin:0}
+
+/* three-up photo row (Brothers' milestones) */
+.ev-photos.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:560px){.ev-photos.three{grid-template-columns:minmax(0,1fr)}}
