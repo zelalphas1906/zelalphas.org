@@ -142,3 +142,13 @@
 /* three-up photo row (Brothers' milestones) */
 .ev-photos.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:560px){.ev-photos.three{grid-template-columns:minmax(0,1fr)}}
+/* Featured event (Lovers & Friends 2027) */
+.feature{background:var(--black);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.feature .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,64px);align-items:center}
+.feature-flyer img{width:100%;height:auto;display:block;border:1px solid var(--gold)}
+.feature-txt h2{font:clamp(30px,4vw,46px)/1.12 "Libre Caslon Display",Georgia,serif;color:var(--gold);margin:8px 0 14px}
+.feature-txt .when{font-weight:600;letter-spacing:.04em;color:var(--cream)}
+.feature-txt .price{color:var(--gold);font-weight:600;margin-top:18px}
+.feature-txt .row{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 14px}
+.feature-txt .note{font-size:13px;opacity:.8}
+@media(max-width:820px){.feature .wrap{grid-template-columns:minmax(0,1fr)}.feature-flyer{max-width:460px}}
